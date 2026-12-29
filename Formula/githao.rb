@@ -1,16 +1,16 @@
 class Githao < Formula
   desc "Interactive Git history and branch graph for the terminal"
   homepage "https://github.com/chihhaocooly/githao"
-  version "0.1.2"
+  version "0.1.3"
 
   on_arm do
-    url "https://github.com/chihhaocooly/githao/releases/download/v0.1.2/githao-v0.1.2-macos-arm64.zip"
-    sha256 "b4f60d17c0804564b0935b5bbc4b994bd41fd1daff08d62a930b5db7c8356a72"
+    url "https://github.com/chihhaocooly/githao/releases/download/v0.1.3/githao-v0.1.3-macos-arm64.zip"
+    sha256 "518080fdcb01787a545efa165fb1dd82d198995d1a44b2febede8a9419fff4a9"
   end
 
   on_intel do
-    url "https://github.com/chihhaocooly/githao/releases/download/v0.1.2/githao-v0.1.2-macos-x86_64.zip"
-    sha256 "4521e689497828cec16cdb06a0d87af938a7613fe8a0c25232b909f231447595"
+    url "https://github.com/chihhaocooly/githao/releases/download/v0.1.3/githao-v0.1.3-macos-x86_64.zip"
+    sha256 "2fed8009d608352f60d80d96f5d749383ab04ab14012ba5bf9907d17905461b9"
   end
 
   depends_on :macos
